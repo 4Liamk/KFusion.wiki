@@ -95,7 +95,7 @@ Perform binary operation on both images
 Store result
 ```
 
-####Application 3: High Dependency Low Fusion
+####Application 3: High Dependency and Low Fusion
 In order to complete the spectrum, the highest dependency case represents a high amount of dependencies leading to very little fusion opportunity.  It is a bare-bones case where overlap is minimum, but the kernel needs to access a large number of values.  The algorithm and operations can be seen in the algorithms below:
 
 ```
