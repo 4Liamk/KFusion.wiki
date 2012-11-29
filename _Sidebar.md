@@ -1,5 +1,5 @@
 **Index:**
-[[Home]]
+* [[Home]]
 * [[KFusion Usage]]
 * [[Background and Related Work]]
     * [[Concurrency]] 
