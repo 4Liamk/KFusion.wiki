@@ -1,3 +1,5 @@
+
+
 ## Concurrency
 In 2005, Herb Stutter put forth a paper *The Free Lunch is Over: A Fundamental Turn Toward Concurrency in Software*.  This work notes why we need a fundamental change toward concurrency.   For the longest time the clock speed of processors continued to increase and operations became more and more optimized.  Unfortunately this trend is over and we cannot expect CPU speeds to increase significantly.  What is increasing is the number of processors available and now even commodity systems are multi-core.  This has pushed concurrency into the forefront.
 
