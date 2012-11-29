@@ -1,0 +1,4 @@
+Previous work has highlighted the need for principled approaches to modularity and information hiding, even in highly optimized code.   In a case where an application uses a library, such as in the case studies given in this work, ideally the developer does not need to look any further than the API for the library.  Fusion and deforestation applied to the kernels in the library---in application-specific ways---can provide opportunities for significant performance gains.  This section evaluates the Kfusion OpenCL-to-OpenCL source to source transformer both qualitatively in terms use of use and software engineering benefits and quantitatively in terms of performance.
+
+* [[Qualitative Evaluation]]
+* [[Quantitative Evaluation]]
