@@ -90,3 +90,9 @@ KFusion starts by duplicating each kernel executed and using the argument mappin
 
 At this point KFusion has a collection of kernels with unique variable names and IO information.  At this point KFusion constructs a dependency tree.
 
+Example of it can be seen on the [Tree Construction Page](Tree Construction and Fusion).
+
+The tree is constructed bottom up starting at the last executed kernel and matches inputs and outputs.  Collapsing the tree involves matching the root nodes load operations with the parent node's store operations.  When a match is found, the global load and store is replaced by a local assignment --- which the compiler should eliminate.  Then in order to further improve performance, asynchronous operations are rearranged to overlap communication and computation.
+
+##End Result
+With the addition of 2 pragma's, a new kernel and function are created.  These amortise the costs of the each component kernel and function.  This result is available in the new source code and can be viewed by the programmer for the purposes of further optimization and understanding.
