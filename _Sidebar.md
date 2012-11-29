@@ -4,6 +4,7 @@
     * [[Concurrency]] 
     * [[Modularity]]
     * [[OpenCL]]
+    * [[Loop Fusion and Deforestation]]
     * [[Performance Frameworks]]
 * [[KFusion Transformation Overview]]
     * [[Annotations]]
