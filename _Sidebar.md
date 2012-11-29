@@ -1,1 +1,17 @@
-this is the sidebar?
+**Index:**
+* [[KFusion Usage]]
+* [[Background and Related Work]]
+    * [[Concurrency]] 
+    * [[Modularity]]
+    * [[OpenCL]]
+    * [[Performance Frameworks]]
+* [[KFusion Transformation Overview]]
+    * [[Annotations]]
+    * [[Tree Construction and Fusion]]
+* [[Case Studies]]
+    * [[Image Manipulation]]
+    * [[Linear Algebra]]
+    * [[OpenCL Physics]]
+* [[Evaluation]]
+   * [[Quantitative Evaluation]]
+   * [[Qualitative Evaluation]]
