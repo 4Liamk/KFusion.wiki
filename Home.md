@@ -3,6 +3,10 @@ A tool which re-modularizes OpenCL code at compile time to improve performance. 
 
 * [[KFusion Usage]]
 * [[Background and Related Work]]
+    * [[Concurrency]] 
+    * [[Modularity]]
+    * [[OpenCL]]
+    * [[Performance Frameworks]]
 * [[KFusion Transformation Overview]]
     * [[Annotations]]
     * [[Tree Construction and Fusion]]
