@@ -14,7 +14,7 @@ At the library level, KFusion goes through the given OpenCL library and collects
 For each function KFusion collects:
 * Synchronization requirements
 * All pre-OpenCL operations (setup) 
-* The OpenCL operations (kernel executions)
+* The OpenCL operations (kernel arguments executions)
 * The post-OpenCL operations
 
 ###Kernel Level Analysis
@@ -66,4 +66,27 @@ becomes:
 ```
 
 ###Library Level Synthesis
+At the library level, functions are combined.  The arguments are mapped to unique names:
+```
+dash2 --> arg_1
+dash2->width*1.1 --> arg_2
+dash2->height*1.1 --> arg_3
+0.20 --> arg_4
+```
+Then each function is duplicated and the argument names are replaced with the unique mappings.  The functions variables are renamed based on these assignments in order to ensure that different invocations of the same function are semantically unique.
+
+Then the functions statements are combined in groups, pre-statements, post-statement and OpenCL statements.  The OpenCL calls are a special case, there are two major types:
+* kernel argument statements which set the arguments for a given kernel
+* kernel enqueue statement which actually executes these kernels
+
+KFusion combines these statements into _kernel invocations_ which keeps track of which kernels are executed with which arguments.
+
+In the end, KFusion has a set of these.  They are combined into a single kernel invocation.  This has the minimum number of arguments from the superset.  At this point KFusion creates a statement which executes a new kernel based on the previous invocations. 
+
 ###Kernel Level Synthesis
+Finally KFusion creates the new kernel which is required by the library.  This is perhaps the most interesting part of the process.
+
+KFusion starts by duplicating each kernel executed and using the argument mappings replaces the argument names.  Then each variable is renamed to reflect the unique execution of the kernel.  
+
+At this point KFusion has a collection of kernels with unique variable names and IO information.  At this point KFusion constructs a dependency tree.
+
