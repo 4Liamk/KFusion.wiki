@@ -8,5 +8,5 @@ A tool which re-modularizes OpenCL code at compile time to improve performance. 
     * [[Tree Construction and Fusion]]
 * [[Case Studies]]
 * [[Evaluation]]
-   *[[Quantitative Evaluation]]
-   *[[Qualitative Evaluation]]
+   * [[Quantitative Evaluation]]
+   * [[Qualitative Evaluation]]
