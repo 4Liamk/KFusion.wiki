@@ -1,4 +1,4 @@
-For each case study there were several application scenarios.
+For each case study there were several application scenarios.  Each was evaluated on both a Tesla 2075 as well as an Intel i7 CPU.  The results for each are shown below.
 
 ##Image Manipulation
 In general, KFusion can provide significant performance boosts for this kinda of problem.  Image manipulation is data intensive and operates on shared data.   There were four test cases as detailed in [[Image Manipulation]] case study page going from low to high dependencies.
